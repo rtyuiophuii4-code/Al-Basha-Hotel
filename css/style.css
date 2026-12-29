@@ -1,0 +1,65 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+
+header, footer {
+    background-color: black;
+    padding: 25px;
+    text-align: center;
+}
+
+h1, h2, strong {
+    color: #D4AF65;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+.hero {
+    padding: 100px 20px;
+    background-color: #222;
+}
+
+.button, button {
+    background-color: #D4AF65;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    border: 1px solid #D4AF65;
+    padding: 10px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin: 10px;
+}
